@@ -1,0 +1,8 @@
+[package]
+name = "formattable"
+version = "0.1.0"
+edition = "2024"
+description = "The FormatTable Command Aligns Tab-Separated Records into Readable Tables with Selected Columns and Width Limits for Long Values"
+
+[dependencies]
+clap = { version = "=4.6.6", default-features = false, features = ["derive", "std", "help", "usage", "error-context", "suggestions"] }
